@@ -21,3 +21,8 @@ h2 { font-size: 18px; margin-bottom: 4px; }
 .completed .todo-text { text-decoration: line-through; }
 .delete-button { margin-left: 8px; }
 footer { margin-top: 32px; font-size: 12px; }
+/* 「追加」ボタンの色を変更 */
+.form-row button {
+  background-color: #ef4444; /* 赤色 */
+  color: #fff;               /* 文字は白 */
+}
